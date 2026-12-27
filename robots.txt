@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrezagerami.github.io/sitemap.xml
